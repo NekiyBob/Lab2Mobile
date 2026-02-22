@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Арт-галерея</string>
+
+    <string name="btn_previous">Предыдущий</string>
+    <string name="btn_next">Следующий</string>
+
+    <string name="cd_artwork_image">Изображение экспоната</string>
+    <string name="cd_previous">Показать предыдущий экспонат</string>
+    <string name="cd_next">Показать следующий экспонат</string>
+
+    <string name="year_format">(%1$d)</string>
+    <string name="author_year_format">%1$s %2$s</string>
+
+    <string name="art1_title">Папа Иннокентий X</string>
+    <string name="art1_author">Диего Веласкес</string>
+
+    <string name="art2_title">Мадам X</string>
+    <string name="art2_author">Джон Сарджент</string>
+
+    <string name="art3_title">Смеющийся кавалер</string>
+    <string name="art3_author">Франс Хальс</string>
+</resources>
