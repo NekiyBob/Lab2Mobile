@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+
+    <string name="cd_artwork_image">Artwork image</string>
+    <string name="cd_previous">Show previous artwork</string>
+    <string name="cd_next">Show next artwork</string>
+
+    <string name="year_format">(%1$d)</string>
+    <string name="author_year_format">%1$s %2$s</string>
+
+    <string name="art1_title">Pope Innocent X</string>
+    <string name="art1_author">Diego Velázquez</string>
+
+    <string name="art2_title">Madame X</string>
+    <string name="art2_author">John Sargent</string>
+
+    <string name="art3_title">The Laughing Cavalier</string>
+    <string name="art3_author">Frans Hals</string>
+</resources>
