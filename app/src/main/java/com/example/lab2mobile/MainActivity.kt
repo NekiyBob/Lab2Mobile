@@ -20,7 +20,7 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // ✅ восстановление индекса после поворота
+
         index = savedInstanceState?.getInt(KEY_INDEX) ?: 0
 
         binding.prevButton.setOnClickListener {
@@ -50,16 +50,15 @@ class MainActivity : AppCompatActivity() {
         val authorPlusYear = getString(R.string.author_year_format, getString(art.authorResId), year)
         binding.authorText.text = authorPlusYear
 
-        // ✅ кнопки disabled на границах
+
         binding.prevButton.isEnabled = index > 0
         binding.nextButton.isEnabled = index < artworks.lastIndex
     }
 
-    // ✅ сохранение состояния при повороте
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         outState.putInt(KEY_INDEX, index)
-        // Можно не сохранять isEnabled отдельно: оно вычисляется из index.
+
     }
 
     private companion object {
